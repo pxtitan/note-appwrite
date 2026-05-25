@@ -18,7 +18,6 @@ async function createNote(userId, title, description, priority, isPinned, colorC
   }
 
   return databases.createDocument(databaseId, collectionId, ID.unique(), {
-    authorId: userId,
     title: trimmedTitle,
     description: trimmedDescription,
     priority,
@@ -35,7 +34,6 @@ async function getNotes(userId) {
   assertConfig()
 
   const response = await databases.listDocuments(databaseId, collectionId, [
-    Query.equal('authorId', userId),
     Query.orderDesc('$createdAt'),
     Query.limit(100),
   ])

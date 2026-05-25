@@ -21,7 +21,7 @@ Copy [.env.example](.env.example) to `.env` and fill in your Appwrite values:
 1. Create an Appwrite project and add a Web platform for the Vite dev URL.
 2. Enable Email/Password auth and Google OAuth in the Auth section.
 3. Create a database, then create a table named `notes`.
-4. Add columns for `title`, `description`, `priority`, `isPinned`, `colorCode`, and `authorId`.
+4. Add columns for `title`, `description`, `priority`, `isPinned`, and `colorCode`.
 5. Set row permissions so each row is readable, updateable, and deletable by its owner.
 
 The app hides the login and notes UI until the environment variables are present.
